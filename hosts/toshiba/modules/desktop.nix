@@ -15,7 +15,7 @@
       appearance = {
         scheme = "Catppuccin";
         wallpaper = {
-          path = ../../../wallpaper/dark-forest.jpg;
+          path = ../../../wallpaper/alicia-watson-chibi.png;
           fill_mode = "crop";
           fill_color = "#1e1e2e";
         };

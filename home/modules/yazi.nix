@@ -40,10 +40,7 @@ in
       plugins = {
         ouch = pkgs.yaziPlugins.ouch;
         sudo = pkgs.yaziPlugins.sudo;
-        gvfs = {
-          package = pkgs.yaziPlugins.gvfs;
-          setup = true;
-        };
+
         chmod = pkgs.yaziPlugins.chmod;
         rsync = pkgs.yaziPlugins.rsync;
         lazygit = pkgs.yaziPlugins.lazygit;
@@ -230,31 +227,7 @@ in
             run = "plugin sudo -- remove";
             desc = "sudo trash";
           }
-          # GVFS
-          {
-            on = [
-              "M"
-              "m"
-            ];
-            run = "plugin gvfs -- select-then-mount --jump";
-            desc = "Mount device and jump";
-          }
-          {
-            on = [
-              "M"
-              "u"
-            ];
-            run = "plugin gvfs -- select-then-unmount";
-            desc = "Unmount device";
-          }
-          {
-            on = [
-              "g"
-              "m"
-            ];
-            run = "plugin gvfs -- jump-to-device";
-            desc = "Jump to device";
-          }
+
           # Lazygit
           {
             on = [

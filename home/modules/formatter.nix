@@ -12,8 +12,8 @@
     shellcheck
 
     # Docker
-    hadolint
-    dockerfile-language-server
+    # hadolint
+    # dockerfile-language-server
 
     # Ansible
     ansible-lint

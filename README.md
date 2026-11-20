@@ -13,7 +13,7 @@
 ---
 
 > [!CAUTION]
-> **Living on the Edge:** This configuration tracks **`nixpkgs/nixos-unstable-small`**.
+> **Living on the Edge:** This configuration tracks **`nixpkgs/master`**.
 >
 > - **Binary might be haven't build:** You _will_ hear the CPU fan scream as it compiles packages from source yeah most of them already compiled but sometimes you'll find a compile.
 > - If you want peace of mind or value your battery life, stick to `nixos-unstable` or the official stable channels.

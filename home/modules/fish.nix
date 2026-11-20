@@ -41,9 +41,9 @@ in
       set -g fish_greeting ""
 
       # Show fastfetch only on local sessions (not SSH)
-      if test -z "$SSH_CONNECTION"
-        fastfetch
-      end
+       if test -z "$SSH_CONNECTION"
+         fastfetch
+       end
 
       # Vi mode
       fish_vi_key_bindings

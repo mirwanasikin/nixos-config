@@ -24,10 +24,10 @@
           installDependencies = true;
           installRuntimeDependencies = true;
         };
-        docker = {
-          enable = true;
-          installDependencies = true;
-        };
+        # docker = {
+        #   enable = true;
+        #   installDependencies = true;
+        # };
         clangd = {
           enable = true;
           installDependencies = true;
