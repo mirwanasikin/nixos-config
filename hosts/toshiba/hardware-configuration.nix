@@ -45,6 +45,16 @@
     fsType = "ext4";
   };
 
+  fileSystems."/mnt/HDD-STORAGE" = {
+    device = "/dev/disk/by-label/HDD-STORAGE";
+    fsType = "ext4";
+    options = [
+      "nofail"
+      "x-systemd.device-timeout=5s"
+      "noatime"
+    ];
+  };
+
   swapDevices = [
     {
       device = "/dev/disk/by-label/swap";

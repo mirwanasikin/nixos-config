@@ -7,21 +7,35 @@
 }:
 
 {
-  # List NixOS Kernel
 
-  # NOTE: Kernel Latest
+  # Kernel Cachy
+  nixpkgs.overlays = [
+    inputs.nix-cachyos-kernel.overlays.pinned
+  ];
+
+  # NOTE: List Kenrel
+  #
   boot = {
     # Latest, Zen and RC
     # kernelPackages = pkgs.linuxKernel.packages.linux_testing; # Kernel RC
+    # kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-rc;
     # kernelPackages = pkgs.linuxPackages_latest; # Kernel Latest
+    # kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest;
     # kernelPackages = pkgs.linuxKernel.packages.linux_zen; # Kernel zen
+    # kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-bore-x86_64-v2;
+    # kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest-lto;
+    kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-bore-lto;
 
     # Kernel LTS
     # kernelPackages = pkgs.linuxPackages; # Kernel LTS
+    # kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-lts-lto;
+    # kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-lts;
+    # kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-lts-lto-x86_64-v2;
     # kernelPackages = pkgs.linuxKernel.packages.linux_xanmod; # Kernel xanmod
-    kernelPackages = pkgs.linuxKernel.packages.linux_6_12; # Kernel LTS 6.12
+    # kernelPackages = pkgs.linuxKernel.packages.linux_6_12; # Kernel LTS 6.12
     # kernelPackages = pkgs.linuxKernel.packages.linux_6_6; # Kernel LTS 6.6
     # kernelPackages = pkgs.linuxKernel.packages.linux_6_1; # Kernel LTS 6.1
+
   };
 
   # Kernel Compile straight from torvalds
@@ -57,28 +71,6 @@
   #   }
   # );
 
-  # Kernel Cachy
-  # nixpkgs.overlays = [
-  #   inputs.nix-cachyos-kernel.overlays.pinned
-  # ];
-
   # hardware.deviceTree.enable = false;
-
-  # boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-rc;
-  # boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-lts;
-  # boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-lts-x86_64-v2;
-  # boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest;
-  # boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-bore-x86_64-v2;
-  # boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-lts-lto;
-  # boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest-lto;
-  # boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-bore-lto;
-
-  # Binary cache
-  # nix.settings.trusted-public-keys = [
-  #   "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY="
-  #   "lantian:EeAUQ+W+6r7EtwnmYjeVwx5kOGEBpjlBfPlzGlTNvHc="
-  #   # "cache.garnix.io:CTFPyKSLcx5RMJKfLo5EEPUObbA78b0YQ2DTCJXqr9g="
-  # ];
-
   systemd.services.nix-daemon.serviceConfig.TimeoutStartSec = "infinity";
 }
