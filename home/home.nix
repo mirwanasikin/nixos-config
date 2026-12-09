@@ -29,6 +29,7 @@
     ./modules/emacs.nix
     # ./modules/deckcraft.nix
     # ./modules/gridcraft.nix
+    ./modules/chrome.nix
   ];
 
   home = {

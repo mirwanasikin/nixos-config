@@ -58,7 +58,6 @@
 
     # Browser
     w3m
-    google-chrome
 
     # Email
     mu
