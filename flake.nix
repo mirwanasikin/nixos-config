@@ -21,8 +21,8 @@
     niri.inputs.nixpkgs.follows = "nixpkgs";
 
     # helium-browser = {
-    #  url = "github:oxcl/nix-flake-helium-browser";
-    #  inputs.nixpkgs.follows = "nixpkgs";
+    #   url = "github:oxcl/nix-flake-helium-browser";
+    #   inputs.nixpkgs.follows = "nixpkgs";
     # };
 
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";

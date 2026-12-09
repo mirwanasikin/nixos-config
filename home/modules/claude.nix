@@ -2,11 +2,11 @@
 
 let
   pname = "claude-desktop";
-  version = "18.19841.1";
+  version = "18.57950.2";
 
   src = pkgs.fetchurl {
-    url = "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_18.19841.1_amd64.deb";
-    hash = "sha256-4oakiXFUuHA/8/+Cy6CaQM+eyKgJcGSwahXOqfTiSVk=";
+    url = "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_18.57950.2_amd64.deb";
+    hash = "sha256-3kJgefRGIEh9FZs2jTEp69a9iNl1bvnc60EEiW27uPQ=";
   };
 
   claude-desktop-pkg = pkgs.stdenv.mkDerivation {

@@ -33,6 +33,7 @@ _:
   environment = {
     enableAllTerminfo = true;
     localBinInPath = true;
+
   };
 
   # Binary

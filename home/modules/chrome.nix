@@ -4,11 +4,11 @@ _:
   programs.google-chrome = {
     enable = true;
     commandLineArgs = [
-      "--enable-features=VaapiVideoDecodeLinuxGL,VaapiVideoDecoder,UseOzonePlatform"
       "--ozone-platform-hint=auto"
+      "--enable-features=VaapiVideoDecoder,VaapiIgnoreDriverChecks"
       "--ignore-gpu-blocklist"
-      "--enable-gpu-rasterization"
-      "--enable-zero-copy"
+      "--use-gl=angle"
+      "--use-angle=gl-egl"
     ];
   };
 }

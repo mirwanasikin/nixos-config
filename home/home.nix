@@ -4,7 +4,7 @@
   imports = [
     inputs.spicetify-nix.homeManagerModules.default
     ./modules/foot.nix
-    # ./modules/firefox.nix
+    ./modules/firefox.nix
     # ./modules/spicetify.nix
     ./modules/packages.nix
     ./modules/dotfiles.nix
@@ -29,7 +29,7 @@
     ./modules/emacs.nix
     # ./modules/deckcraft.nix
     # ./modules/gridcraft.nix
-    ./modules/chrome.nix
+    # ./modules/chrome.nix
   ];
 
   home = {

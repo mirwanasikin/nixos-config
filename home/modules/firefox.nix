@@ -198,8 +198,8 @@
           ublock-origin
           proton-pass
           vimium-c
-          stylus
-          darkreader
+          # stylus
+          # darkreader
           # Required by the catppuccin module to apply the theme (Firefox Color)
           firefox-color
           multi-account-containers
