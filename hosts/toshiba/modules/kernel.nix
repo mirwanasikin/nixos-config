@@ -24,7 +24,7 @@
     # kernelPackages = pkgs.linuxKernel.packages.linux_zen; # Kernel zen
     # kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-bore-x86_64-v2;
     # kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest-lto;
-    kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-bore-lto;
+    # kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-bore-lto;
 
     # Kernel LTS
     # kernelPackages = pkgs.linuxPackages; # Kernel LTS
@@ -32,7 +32,7 @@
     # kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-lts;
     # kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-lts-lto-x86_64-v2;
     # kernelPackages = pkgs.linuxKernel.packages.linux_xanmod; # Kernel xanmod
-    # kernelPackages = pkgs.linuxKernel.packages.linux_6_12; # Kernel LTS 6.12
+    kernelPackages = pkgs.linuxKernel.packages.linux_6_12; # Kernel LTS 6.12
     # kernelPackages = pkgs.linuxKernel.packages.linux_6_6; # Kernel LTS 6.6
     # kernelPackages = pkgs.linuxKernel.packages.linux_6_1; # Kernel LTS 6.1
 
