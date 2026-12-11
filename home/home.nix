@@ -5,7 +5,6 @@
     inputs.spicetify-nix.homeManagerModules.default
     ./modules/foot.nix
     ./modules/firefox.nix
-    # ./modules/spicetify.nix
     ./modules/packages.nix
     ./modules/dotfiles.nix
     ./modules/fastfetch.nix
@@ -23,10 +22,11 @@
     ./modules/noctalia.nix
     ./modules/niri.nix
     ./modules/yazi.nix
-    # ./modules/helium.nix
-    ./modules/wordcraft.nix
-    ./modules/claude.nix
     ./modules/emacs.nix
+    # ./modules/spicetify.nix
+    # ./modules/helium.nix
+    # ./modules/wordcraft.nix
+    # ./modules/claude.nix
     # ./modules/deckcraft.nix
     # ./modules/gridcraft.nix
     # ./modules/chrome.nix
@@ -35,7 +35,7 @@
   home = {
     username = "irwan";
     homeDirectory = "/home/irwan";
-    stateVersion = "26.11";
+    stateVersion = "27.05";
 
     file."Pictures/Wallpaper" = {
       source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nixos-config/wallpaper";

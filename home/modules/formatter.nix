@@ -37,6 +37,7 @@
     # Rust
     cargo
     rust-analyzer
+    rustfmt
 
     # Python
     ruff

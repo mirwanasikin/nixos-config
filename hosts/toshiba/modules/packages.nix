@@ -56,6 +56,7 @@
     clang
     rustc
     zig
+    go
 
     # Cert
     mkcert

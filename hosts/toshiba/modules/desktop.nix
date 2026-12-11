@@ -58,6 +58,7 @@
     nerd-fonts.caskaydia-mono
     nerd-fonts.meslo-lg
     nerd-fonts.jetbrains-mono
+    nerd-fonts.iosevka
     corefonts
     vista-fonts
   ];
