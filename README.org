@@ -1,0 +1,50 @@
+#+title: Personal NixOS Config
+
+My personal NixOS config made by Irwan Asikin.
+
+** The Philosophy 🧠
+Well the actual reason is I'm too lazy to remember what I did to my config. So I'm not
+using NixOS because I'm smart.
+
+Also I was a touch typist so my hand usually stay on the keyboard, even I'm using
+/Vimium C/ in my browser. I also using ~Doom Emacs~ and ~Neovim~ for my text editor.
+(/I know it's redundant but hey I like it 😆/).
+
+Well of course I'm using some GUI like browser and multimedia player so I'm not that
+stubborn for not using GUI but yeah CLI first.
+
+** My Machine 💻
+So, as of the time this readme was made, I only have one machine for now and it's an old
+laptop *Toshiba Satellite A665-S5710* with this specification:
+
+| Component | Specification                 |
+| CPU       | Intel Core i3 M380 @ 2.53 GHz |
+| Memory    | DDR3 8 GB Dual Channel        |
+| Storage   | SSD SATA III 512 GB           |
+| Network   | Ethernet Cable CAT 5E         |
+
+This machine accompanied me since I'm in the middle school and it's still working. Just
+like everybody said
+
+#+begin_quote
+/if it ain't broke don't fix it/
+#+end_quote
+
+** My Daily Drivers ⌨️
+So here's my daily driver that I used everyday:
+
+| Layer          | Tool                | Why                                               |
+| Window Manager | Niri + Noctalia     | I like Niri works and Noctalia cover all my needs |
+| Text Editor    | Doom Emacs + Neovim | Emacs for long code and Neovim for quick editing  |
+| Multiplexer    | Tmux                | I still prefer tmux rather than the other         |
+| Terminal       | Foot                | Well simply my laptop does not support Kitty      |
+| Browser        | Firefox             | I have my own config for Firefox                  |
+
+** Important Notes ⚠️
+This config using ~agenix~ and that was using my personal ssh key. So it's recommended for
+you to just take some config you like and not using it entirely.
+
+I also does not recommending this for new linux users especially who have no idea about
+Nix.
+
+This repo is using MIT License.
