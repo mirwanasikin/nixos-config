@@ -13,6 +13,8 @@ Also I was a touch typist so my hand usually stay on the keyboard, even I'm usin
 Well of course I'm using some GUI like browser and multimedia player so I'm not that
 stubborn for not using GUI but yeah CLI first.
 
+-----
+
 ** My Machine 💻
 So, as of the time this readme was made, I only have one machine for now and it's an old
 laptop *Toshiba Satellite A665-S5710* with this specification:
@@ -30,6 +32,8 @@ like everybody said
 /if it ain't broke don't fix it/
 #+end_quote
 
+-----
+
 ** My Daily Drivers ⌨️
 So here's my daily driver that I used everyday:
 
@@ -39,6 +43,8 @@ So here's my daily driver that I used everyday:
 | Multiplexer    | Tmux                | I still prefer tmux rather than the other         |
 | Terminal       | Foot                | Well simply my laptop does not support Kitty      |
 | Browser        | Firefox             | I have my own config for Firefox                  |
+
+-----
 
 ** Important Notes ⚠️
 This config using ~agenix~ and that was using my personal ssh key. So it's recommended for
