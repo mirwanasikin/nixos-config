@@ -40,6 +40,8 @@
     android-tools
     age
     sops
+    trivy
+    cargo-audit
 
     # Shell utilities
     tldr
