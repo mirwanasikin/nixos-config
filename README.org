@@ -54,4 +54,3 @@ I also does not recommending this for new linux users especially who have no ide
 Nix.
 
 This repo is using MIT License.
-** Test
